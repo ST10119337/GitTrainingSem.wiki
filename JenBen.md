@@ -1,3 +1,3 @@
 Artificial Intelligence (AI) has been making significant strides in the field of healthcare, revolutionizing the way medical professionals diagnose, treat, and manage various conditions. By leveraging advanced algorithms and machine learning techniques, AI has the potential to enhance medical decision-making, streamline administrative processes, and improve patient outcomes.
 
-Contributed by : [Jennifer Mogami] https://github.com/ST10119337
+Contributed by : [Jennifer Mogami](https://github.com/ST10119337)
